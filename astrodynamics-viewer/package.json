@@ -1,0 +1,21 @@
+{
+  "name": "astrodynamics-viewer",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Visor Científico 3D de Telemetría Astrodinámica N-Cuerpos y Diagnóstico HPC (MPI + CUDA + OpenMP)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
+

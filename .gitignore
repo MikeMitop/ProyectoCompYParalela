@@ -1,0 +1,11 @@
+# Artefactos de compilación C++ / CUDA
+src/*.o
+bin/simulator
+*.o
+
+# Dependencias y build del frontend (Vite / Node)
+astrodynamics-viewer/node_modules/
+astrodynamics-viewer/dist/
+
+# Directorio temporal de trabajo
+agy-demo/
